@@ -11,11 +11,11 @@ It is a part of Gluur, open source software to see and control a computer from a
 
 | Place on the card | What | From |
 |---|---|---|
-| 32 KiB | Header, Rockchip's memory file, first stage (SPL) | `spl.bin` from here; [`gluur/image`](https://github.com/gluur/image) adds the rest |
+| 32 KiB | Header, Rockchip's memory file, first stage (SPL) | `spl.bin` from here; [`gluur/gluur`](https://github.com/gluur/gluur) adds the rest |
 | 8 MiB | U-Boot | `u-boot.itb` from here |
-| 16 MiB | FAT16 partition with kernel, device tree and a small system | `gluur/image` |
+| 16 MiB | FAT16 partition with kernel, device tree and a small system | `gluur/gluur` |
 
-Rockchip's memory file is closed. It is in `firmware/rv1106` of `gluur/image`.
+Rockchip's memory file is closed. It is in `firmware/rv1106` of `gluur/gluur`.
 
 ## Building
 
@@ -42,7 +42,7 @@ The start command never uses the eMMC. The first stage and U-Boot do initialise 
 
 ## Tested
 
-- The first stage packed by `gluur/image` is equal, byte for byte, to that of U-Boot's `mkimage`, with random bytes in place of the memory file.
+- The first stage packed by `gluur/gluur` is equal, byte for byte, to that of U-Boot's `mkimage`, with random bytes in place of the memory file.
 - **Not** tested: the memory file, the first stage and U-Boot on a board.
 
 ## Licence
