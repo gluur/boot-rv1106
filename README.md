@@ -23,7 +23,7 @@ You need a PC with Linux, GCC 14 for `arm-linux-gnueabihf`, `flex`, `bison`, `bc
 
 1. Set `WORK` to a build folder.
 2. Put `sysdrv/source/uboot/u-boot` of `LuckfoxTECH/luckfox-pico`, commit `9765a709db7dc0732a53f1665e0c0f0074764ec7`, in `$WORK/uboot/src`, with its path.
-3. Put `gluur/linux-rv1106` beside this repository. Its `scripts/env.sh` names the places of the tools. For other places, write your own file and set `ENV`.
+3. `scripts/env.sh` names the places of the tools. For other places, write your own file and set `ENV`.
 4. Run `scripts/build.sh`. The results are `spl.bin` and `u-boot.itb` in `$WORK/uboot/result`.
 
 ## Why this U-Boot

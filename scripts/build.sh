@@ -1,11 +1,11 @@
 #!/bin/bash
 # build.sh: builds the first stage (SPL) and U-Boot for the RV1106.
 # WORK: build folder. In it: uboot/src, the source named in README.md.
-# ENV: the file that sets PATH and T (folder with the host libraries); default: scripts/env.sh of `linux-rv1106` beside this repository.
+# ENV: the file that sets PATH and T (folder with the host libraries); default: env.sh beside this script.
 # Result in $WORK/uboot/result.
 set -euo pipefail
 WORK=${WORK:?set WORK to the build folder}; R=$(cd "$(dirname "$0")/.." && pwd)
-set +u; . "${ENV:-$R/../linux-rv1106/scripts/env.sh}"; set -u
+set +u; . "${ENV:-$R/scripts/env.sh}"; set -u
 cd "$WORK/uboot"
 U=$PWD/src/sysdrv/source/uboot/u-boot
 grep -q "Gluur starts" "$U/include/configs/evb_rv1106.h" || patch -d "$U" -p1 <"$R/patches/0001-start-from-a-normal-card.patch"
