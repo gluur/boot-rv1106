@@ -1,11 +1,15 @@
 # Gluur boot chain for the RV1106
 
+> [!IMPORTANT]
+> **This repository has moved** to [`soc/rv1106/boot`](https://github.com/gluur/gluur/tree/main/soc/rv1106/boot) in `gluur/gluur`, next to the kernel for the same chip.
+> Nothing changes here any more. The first stage in the new place also has no code that writes the fuses of the chip. The one from here has such code, but only reads with it.
+
 This repository builds the first stage (SPL) and U-Boot for KVM devices with a Rockchip RV1106. For now that is the Luckfox PicoKVM, as a test board. The JetKVM has the same chip.
 
 It is a part of Gluur, open source software to see and control a computer from a browser.
 
 > [!WARNING]
-> **This has never started on a real board.** State: 2026-12-27.
+> This is in development. It goes on in `gluur/gluur`.
 
 ## Where it goes
 
